@@ -1,36 +1,31 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# World Peace | The Sanctuary of Unity
 
-## Getting Started
+A high-fidelity, interactive digital ecosystem built for global peace resonance.
 
-First, run the development server:
+## 🌐 Live Demo
+You can view the live website here:
+**[https://prayashdhar2012-blip.github.io/World-Peace-Tsvs-Tech-Fest-Web-Verse/](https://prayashdhar2012-blip.github.io/World-Peace-Tsvs-Tech-Fest-Web-Verse/)**
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+*(Note: If the link doesn't show the site yet, go to **Settings > Pages** in this repository and select the **docs** folder as the publishing source.)*
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## ✨ Features
+- **Interactive Navigation Globe**: A 3D draggable sphere connecting you to the World Peace Ethos.
+- **Global Resonance Map**: Real-time visualization of peace nodes across 13+ major global cities.
+- **Well of Intent**: Pour your thoughts into the collective stream with liquid animations.
+- **Liquid Cursor**: Smooth, translucent blue follow-animations for an immersive experience.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🛠️ Built By
+**Prayash Dhar**  
+*Bilabong High International School*
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
+## Technical Setup
+This project is built with **Next.js**, **Three.js (React Three Fiber)**, and **Framer Motion**.
 
-## Learn More
+### Development
+1. Clone the repo
+2. Run `npm install`
+3. Run `npm run dev`
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### Production
+The production-ready static site is located in the `/docs` folder for GitHub Pages compatibility.
