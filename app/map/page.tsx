@@ -1,3 +1,5 @@
+"use client";
+
 import { GlobalResonanceMap } from "@/components/GlobalResonanceMap";
 import { FixedThoughtBox } from "@/components/FixedThoughtBox";
 import { useLanguage } from "@/lib/LanguageContext";

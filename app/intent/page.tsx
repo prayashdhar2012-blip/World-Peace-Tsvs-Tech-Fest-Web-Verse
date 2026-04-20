@@ -1,3 +1,5 @@
+"use client";
+
 import { WellOfIntent } from "@/components/WellOfIntent";
 import { FixedThoughtBox } from "@/components/FixedThoughtBox";
 import { useLanguage } from "@/lib/LanguageContext";

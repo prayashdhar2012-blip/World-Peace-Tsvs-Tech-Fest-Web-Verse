@@ -1,2 +1,2 @@
-:HL["/World-Peace-Tsvs-Tech-Fest-Web-Verse/_next/static/chunks/0zn6t8.4l8ml-.css","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"/_not-found","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"LcS6YbTMW09qVcL5APdij"}
+:HL["/World-Peace-Tsvs-Tech-Fest-Web-Verse/_next/static/chunks/0wl518-r2yeot.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"/_not-found","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"vpQxUUA3hLR5hR92M6PKM"}
