@@ -1,19 +1,21 @@
 "use client";
 
 import { motion, useAnimationFrame, useMotionValue, useSpring, useTransform } from "framer-motion";
+import { useLanguage } from "@/lib/LanguageContext";
 import { useScrollSpeed } from "@/hooks/useScrollSpeed";
 
 const SCRIPTS = [
-  "शान्तिः", // Sanskrit
-  "ܫܠܡܐ",     // Aramaic
-  "Friðr",     // Old Norse
-  "Εἰρήνη",    // Greek
-  "שָׁלוֹם",    // Hebrew
-  "PEACE",
-  "和谐",      // Chinese (Harmony)
-];
+  { text: "शान्तिः", lang: "sa" },    // Sanskrit
+  { text: "ܫܠܡܐ", lang: "arc" },     // Aramaic
+  { text: "Friðr", lang: "non" },    // Old Norse
+  { text: "Εἰρήνη", lang: "el" },    // Greek
+  { text: "שָׁלוֹם", lang: "he" },    // Hebrew
+  { text: "PEACE", lang: "en" },
+  { text: "和谐", lang: "zh" },      // Chinese (Harmony)
+] as const;
 
 export function InfinitePulseMarquee({ position = "bottom" }: { position?: "top" | "bottom" }) {
+  const { setLanguage } = useLanguage();
   const scrollSpeed = useScrollSpeed();
   const baseVelocity = 0.01;
   
@@ -33,8 +35,8 @@ export function InfinitePulseMarquee({ position = "bottom" }: { position?: "top"
   const x = useTransform(baseX, (v) => `${(v % 100)}%`);
 
   return (
-    <div className={`fixed left-0 w-full overflow-hidden pointer-events-none z-40 h-24 flex items-center ${position === "top" ? "top-0 border-b border-white/5" : "bottom-0 border-t border-white/5"}`}>
-      <div className="absolute inset-0 opacity-20">
+    <div className={`fixed left-0 w-full overflow-hidden z-40 h-24 flex items-center pointer-events-none ${position === "top" ? "top-0 border-b border-white/5" : "bottom-0 border-t border-white/5"}`}>
+      <div className="absolute inset-0 opacity-20 pointer-events-none">
         <svg width="100%" height="100%" preserveAspectRatio="none">
           <motion.path
             d="M 0 50 Q 50 10, 100 50 T 200 50 T 300 50 T 400 50 T 500 50 T 600 50 T 700 50 T 800 50 T 900 50 T 1000 50"
@@ -55,8 +57,12 @@ export function InfinitePulseMarquee({ position = "bottom" }: { position?: "top"
         {[...Array(10)].map((_, i) => (
           <div key={i} className="flex gap-12">
             {SCRIPTS.map((script, idx) => (
-              <span key={idx} className="hover:text-brand-peace transition-colors duration-500">
-                {script}
+              <span 
+                key={`${i}-${idx}`} 
+                onClick={() => setLanguage(script.lang)}
+                className="hover:text-brand-peace transition-colors duration-500 cursor-pointer pointer-events-auto active:scale-95 transform-gpu"
+              >
+                {script.text}
               </span>
             ))}
           </div>

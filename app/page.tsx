@@ -3,8 +3,11 @@
 import { motion } from "framer-motion";
 import { InfinitePulseMarquee } from "@/components/InfinitePulseMarquee";
 import { Testimonials } from "@/components/Testimonials";
+import { useLanguage } from "@/lib/LanguageContext";
 
 export default function Home() {
+  const { t } = useLanguage();
+
   return (
     <main className="relative w-full overflow-x-hidden pt-20">
       <InfinitePulseMarquee position="top" />
@@ -19,8 +22,12 @@ export default function Home() {
             transition={{ duration: 1.5, ease: "easeOut" }}
             className="text-center w-full"
           >
-            <h1 className="text-7xl md:text-9xl font-serif text-brand-white animate-float glow-text drop-shadow-2xl">World Peace</h1>
-            <p className="text-brand-sky text-2xl md:text-3xl font-sans tracking-widest mt-6">The Sanctuary of Unity</p>
+            <h1 className="text-7xl md:text-9xl font-serif text-brand-white animate-float glow-text drop-shadow-2xl">
+              {t("hero_title")}
+            </h1>
+            <p className="text-brand-sky text-2xl md:text-3xl font-sans tracking-widest mt-6">
+              {t("hero_subtitle")}
+            </p>
           </motion.div>
           
           <motion.div 
@@ -37,7 +44,7 @@ export default function Home() {
               transition={{ duration: 2, delay: 1 }}
               className="text-lg text-brand-cloud/60 mt-8 max-w-xl text-center leading-relaxed"
           >
-              In the quantum fabric of our shared humanity, every thought of peace adds one more thread to the tapestry of tomorrow. Interact with the core above.
+              {t("hero_description")}
           </motion.p>
         </div>
       </section>

@@ -7,6 +7,7 @@ import { SidePrism } from "@/components/SidePrism";
 import { SplineBackground } from "@/components/SplineBackground";
 
 import { Footer } from "@/components/Footer";
+import ContactForm from "@/components/ContactForm";
 
 import { CursorBlob } from "@/components/CursorBlob";
 
@@ -27,6 +28,8 @@ export const metadata: Metadata = {
   description: "A digital ecosystem for global peace through Collective Mindfulness.",
 };
 
+import { LanguageProvider } from "@/lib/LanguageContext";
+
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -38,20 +41,23 @@ export default function RootLayout({
       className={`${spaceGrotesk.variable} ${inter.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col text-brand-cloud overflow-x-hidden selection:bg-brand-sky selection:text-white">
-        <StarBackground />
-        <SplineBackground />
-        <SidePrism />
-        <CursorBlob />
-        
-        {/* Atmospheric Layers */}
-        <div className="grain-overlay" />
-        
-        <TopNav />
-        <main className="relative z-10 flex-1 flex flex-col pt-32">
-          {children}
-        </main>
-        
-        <Footer />
+        <LanguageProvider>
+          <StarBackground />
+          <SplineBackground />
+          <SidePrism />
+          <CursorBlob />
+          
+          {/* Atmospheric Layers */}
+          <div className="grain-overlay" />
+          
+          <TopNav />
+          <main className="relative z-10 flex-1 flex flex-col pt-32">
+            {children}
+          </main>
+          
+          <ContactForm />
+          <Footer />
+        </LanguageProvider>
       </body>
     </html>
   );

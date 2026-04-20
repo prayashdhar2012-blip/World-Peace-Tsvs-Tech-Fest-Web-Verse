@@ -35,7 +35,11 @@ const testimonies = [
   }
 ];
 
+import { useLanguage } from "@/lib/LanguageContext";
+
 export function Testimonials() {
+  const { t } = useLanguage();
+
   return (
     <section className="pb-48 pt-32 px-6 w-full max-w-7xl mx-auto z-20">
       <motion.div
@@ -45,7 +49,7 @@ export function Testimonials() {
         viewport={{ once: true }}
         className="text-center mb-20"
       >
-        <h2 className="text-4xl md:text-6xl font-serif text-brand-white mb-4">Voices of Resonance</h2>
+        <h2 className="text-4xl md:text-6xl font-serif text-brand-white mb-4">{t("testimonials_title")}</h2>
         <div className="h-1 w-24 bg-brand-peace mx-auto rounded-full" />
       </motion.div>
 

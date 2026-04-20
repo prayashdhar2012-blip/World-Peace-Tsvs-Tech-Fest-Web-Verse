@@ -4,21 +4,25 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { motion } from "framer-motion";
 
-const LINKS = [
-  { name: "Sanctuary", path: "/" },
-  { name: "Peace Map", path: "/map" },
-  { name: "Well of Intent", path: "/intent" },
-  { name: "Manifesto", path: "/manifesto" },
-];
+import { useLanguage } from "@/lib/LanguageContext";
 
 export function TopNav() {
   const pathname = usePathname();
+  const { t } = useLanguage();
+
+  const LINKS = [
+    { name: t("nav_sanctuary"), path: "/" },
+    { name: t("nav_peace_map"), path: "/map" },
+    { name: t("nav_well_of_intent"), path: "/intent" },
+    { name: t("nav_manifesto"), path: "/manifesto" },
+    { name: "Contact", path: "#contact" },
+  ];
 
   return (
     <header className="fixed top-0 w-full z-50 py-6 px-12 glass-panel !border-x-0 !border-t-0 !rounded-none !bg-brand-deep/80 mt-12 bg-opacity-50">
       <nav className="max-w-7xl mx-auto flex justify-between items-center">
         <Link href="/" className="text-2xl font-serif tracking-wide text-brand-white hover:text-brand-sky transition-colors">
-          WORLD PEACE
+          {t("brand_name")}
         </Link>
 
         <div className="flex gap-8 items-center relative">
