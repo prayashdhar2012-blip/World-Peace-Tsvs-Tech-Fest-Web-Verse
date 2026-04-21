@@ -16,17 +16,17 @@ export default function DefaultDemo() {
 						{
 							icon: MailIcon,
 							label: 'Email',
-							value: 'contact@21st.dev',
+							value: 'prayashdhar.2013@gmail.com',
 						},
 						{
 							icon: PhoneIcon,
 							label: 'Phone',
-							value: '+92 312 1234567',
+							value: '+91 9012232564',
 						},
 						{
 							icon: MapPinIcon,
 							label: 'Address',
-							value: 'Faisalabad, Pakistan',
+							value: 'Billabong High International School, Bhopal, MP',
 							className: 'col-span-2',
 						}
 					]}

@@ -50,6 +50,11 @@ export function InfinitePulseMarquee({ position = "bottom" }: { position?: "top"
         </svg>
       </div>
 
+      {/* Language hint */}
+      <div className={`absolute ${position === "top" ? "bottom-1" : "top-1"} left-1/2 -translate-x-1/2 text-[9px] text-brand-cloud/20 font-sans tracking-[0.3em] uppercase pointer-events-none select-none z-10`}>
+        Click any language to translate the site
+      </div>
+
       <motion.div 
         className="flex whitespace-nowrap gap-12 text-4xl font-serif text-brand-cloud/40 uppercase tracking-widest"
         style={{ x }}

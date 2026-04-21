@@ -103,9 +103,10 @@ export function KineticPrism() {
 
   const sections = [
     { label: "Peace Map", path: "/map", pos: [0, 2.8, 0] as [number, number, number] },
-    { label: "Manifesto", path: "/manifesto", pos: [2.8, -0.8, 0] as [number, number, number] },
-    { label: "Intent", path: "/intent", pos: [-2.8, -0.8, 0] as [number, number, number] },
-    { label: "Vision", path: "/", pos: [0, -2.8, 0] as [number, number, number] },
+    { label: "Manifesto", path: "/manifesto", pos: [2.7, 0.9, 0] as [number, number, number] },
+    { label: "Intent", path: "/intent", pos: [-2.7, 0.9, 0] as [number, number, number] },
+    { label: "Pledge", path: "/pledge", pos: [-1.7, -2.3, 0] as [number, number, number] },
+    { label: "Contact", path: "/contact", pos: [1.7, -2.3, 0] as [number, number, number] },
   ];
 
   return (

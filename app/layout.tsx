@@ -7,7 +7,6 @@ import { SidePrism } from "@/components/SidePrism";
 import { SplineBackground } from "@/components/SplineBackground";
 
 import { Footer } from "@/components/Footer";
-import ContactForm from "@/components/ContactForm";
 
 import { CursorBlob } from "@/components/CursorBlob";
 
@@ -55,10 +54,10 @@ export default function RootLayout({
             {children}
           </main>
           
-          <ContactForm />
           <Footer />
         </LanguageProvider>
       </body>
     </html>
   );
 }
+

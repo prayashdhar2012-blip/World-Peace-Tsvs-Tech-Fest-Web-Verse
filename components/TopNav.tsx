@@ -15,7 +15,8 @@ export function TopNav() {
     { name: t("nav_peace_map"), path: "/map" },
     { name: t("nav_well_of_intent"), path: "/intent" },
     { name: t("nav_manifesto"), path: "/manifesto" },
-    { name: "Contact", path: "#contact" },
+    { name: "Pledge", path: "/pledge" },
+    { name: "Contact", path: "/contact" },
   ];
 
   return (
